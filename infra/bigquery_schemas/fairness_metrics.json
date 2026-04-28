@@ -1,0 +1,7 @@
+[
+  { "name": "audit_id", "type": "STRING", "mode": "REQUIRED" },
+  { "name": "attribute", "type": "STRING" },
+  { "name": "metric_name", "type": "STRING" },
+  { "name": "metric_value", "type": "FLOAT" },
+  { "name": "recorded_at", "type": "TIMESTAMP" }
+]

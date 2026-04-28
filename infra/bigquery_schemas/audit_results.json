@@ -1,0 +1,18 @@
+[
+  { "name": "audit_id", "type": "STRING", "mode": "REQUIRED" },
+  { "name": "user_id", "type": "STRING", "mode": "REQUIRED" },
+  { "name": "organization", "type": "STRING" },
+  { "name": "use_case", "type": "STRING" },
+  { "name": "created_at", "type": "TIMESTAMP" },
+  { "name": "fairness_score", "type": "FLOAT" },
+  { "name": "protected_attributes", "type": "STRING", "mode": "REPEATED" },
+  { "name": "dataset_rows", "type": "INTEGER" },
+  { "name": "disparate_impact_gender", "type": "FLOAT" },
+  { "name": "disparate_impact_race", "type": "FLOAT" },
+  { "name": "disparate_impact_age", "type": "FLOAT" },
+  { "name": "eeoc_flag_gender", "type": "BOOLEAN" },
+  { "name": "eeoc_flag_race", "type": "BOOLEAN" },
+  { "name": "eeoc_flag_age", "type": "BOOLEAN" },
+  { "name": "fix_applied", "type": "STRING" },
+  { "name": "score_after_fix", "type": "FLOAT" }
+]

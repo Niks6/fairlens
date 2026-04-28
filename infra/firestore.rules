@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /audits/{auditId} {
+      allow read, write: if request.auth != null
+                          && resource.data.user_id == request.auth.uid;
+      allow create: if request.auth != null;
+    }
+  }
+}

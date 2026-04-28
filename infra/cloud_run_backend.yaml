@@ -1,0 +1,17 @@
+# Reference Cloud Run service manifest (adjust for gcloud run services replace / Terraform).
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: fairlens-backend
+spec:
+  template:
+    spec:
+      containers:
+        - image: gcr.io/PROJECT_ID/fairlens-backend
+          ports:
+            - containerPort: 8080
+          env:
+            - name: GOOGLE_CLOUD_PROJECT
+              value: PROJECT_ID
+            - name: FRONTEND_URL
+              value: https://your-hosting.web.app
